@@ -29,7 +29,7 @@
 <br />
 
 > [!NOTE]
-> 이 저장소는 **백엔드(Spring Boot)** 입니다. 화면은 [main_project_front](https://github.com/abjsky1/main_project_front)에 있습니다.
+> 이 저장소는 **백엔드(Spring Boot)** 입니다. 화면은 [main_project_front](https://github.com/jaeui777/main_project_front)에 있습니다.
 
 <details open>
 <summary><b>📌 목차</b></summary>
